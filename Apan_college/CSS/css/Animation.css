@@ -1,0 +1,46 @@
+body{
+    background-color:rgb(205, 76, 98)
+} 
+
+.box{
+  height:70px;
+  width:200px;
+  background-color:lightblue;
+
+  animation-name:color;
+  animation-duration:2s;
+  animation-timing-function: ease-in;
+  animation-delay:0;
+  animation-iteration-count:infinite;
+  animation-direction: normal;
+
+  
+}
+@keyframes font-size{
+    from{
+        font-size: 20px;
+        
+    }
+    to{
+        font-size:40px;
+       
+    }
+}
+@keyframes color{
+    from{
+        background-color:blueviolet;
+        width:10px
+    }
+    to{
+        background-color:brown;
+         width:400px;
+    }
+}
+/* @keyframes widthAnimate{
+    from{
+        width:10px;
+    }
+    to{
+        width:400px;
+    }
+} */

@@ -1,0 +1,57 @@
+p:active{
+    color:pink;
+}
+h1,button{
+    color: #B92B27;
+}
+h2{
+    color:aqua;
+}
+button:hover{
+    background-color:blueviolet;
+    color:bisque;
+}
+h2:hover{
+    text-decoration-line: overline;
+}
+input[type="radio"]:checked{
+    color:gold;
+    font-weight:gold;
+
+}
+p:nth-of-type(2){
+    background-color: blueviolet;
+}
+h1::first-letter{
+    color:green;
+}
+p::first-line{
+    color:greenyellow;
+}
+p::selection{
+    background-color:red;
+}
+
+h3{
+    color:pink;
+}
+#greet{
+    color:yellow;
+}
+.myclass{
+    colo:brown;
+}
+
+div p{
+    background-colo:black;
+}
+
+.para{
+    background-color:blue;
+}
+p{
+    background-color:green;
+}
+h4{
+    background-color:blue !important;
+}

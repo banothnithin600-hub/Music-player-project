@@ -1,0 +1,52 @@
+/*div{
+    height:200px;
+    width:200px;
+    background-color:rgba(255,0,0,1);
+    transition: 2s;
+    margin: 0 auto;
+    margin-top:10px;
+    transition: margin-top 2s ease-in-out 2s;
+}
+div:hover{
+    background-color: rgb(163, 98, 13);
+    opacity: 1;
+     border-radius: 50%;
+}*//*
+body{
+    background-color:black;
+}
+section{
+    margin-top:100px;
+}
+div{
+    width:200px;
+    height:50px;
+    text-align:center;
+    background-color: #7aa874;
+    border:2px solid black;
+    margin:10px;
+    margin: 0 auto;
+}
+div:nth-of-type(2n){
+    background-color: #f7db6a;
+}
+/*transformation
+#one{
+    transform: rotate(44deg);
+}
+/* scale can we apply on 2d 3d 
+#two{
+    transform: scale(0.5);
+}
+/* translate :three part 
+#three{
+    transform:translate(50px,50px);
+    transform:translateX(10px);
+    transform:translateY(10px);
+}
+#four{
+    transform: skew(45deg);
+}
+#five{
+    transform:rotate(30deg) translateX(45deg);
+}*/

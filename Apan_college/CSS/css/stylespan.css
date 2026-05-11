@@ -1,0 +1,38 @@
+
+/*div{
+
+     display:block;
+      margin:20px;
+    height: 200px;
+    width:200px;
+    background-color:green;
+    border:2px solid black
+   
+} 
+ h1{
+     border:2px solid black;
+     width:50%;
+ }
+ #outer{
+    height:400px;
+    width:400px;
+    background-color:red ;
+    font-size:20px;
+ }
+ #inner{
+    height:100px;
+    width:100px;
+    background-color:yellow;
+ }*/
+ div{
+  display:inline;
+  background-color:grey;
+  height:300px;
+  width:300px;
+  margin:1em;
+  margin-bottom:40px;
+  margin-left:2em;
+  padding:1em;
+
+ }
+ 

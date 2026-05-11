@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+</head>
+<body>
+    <div>
+    <from action="user">
+        <label for="user" name="name"  placeholder="enter your name">User Name:
+         <input type="text" id="user" name="name" >
+        </label>
+    </from>
+    </div>
+       <br>
+    <form>
+        <div>
+            <label for ="grnder">Sex:</label>
+            <input type="radio" name="fruit" id="Male" value="male">
+            <label for="Male">Male</label>
+
+            <input type="radio" name="fruit" id="Female" value="Female">
+            <label for ="Female">Female</label>
+
+        </div>
+    </form>
+       <br>
+    <div>
+        <form>
+        <label for="country" country :>Country:</label>
+        <select name="sex" id="sex">
+            <option value="Select an country">Select an country</option>
+            <option value="Indian">India</option>
+            <option value ="American">America</option>
+            <option value="Russian">Russia</option>
+            <option value="Chinese">China</option>
+        </select>
+        </form>
+    </div>
+    <br>
+    <div>
+        <form>
+            <label for="agree">Message:</label>
+            <br>
+            <textarea name="feedback" id="feedback"></textarea>
+        </form>
+    </div>
+    <div>
+        <form>
+            <input type="checkbox" id="agree" name="agree">
+            <label type="checkbox" for="agree">Subscribe?</label>
+        </form>
+    </div>
+    <br>
+    <div>
+        <form>
+            <button type="submit" value="submit">Submit</button>
+        </form>
+    </div>
+    
+    
+</body>
+</html>

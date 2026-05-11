@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+</head>
+<body>
+    <form action="https://www.google.com/search?q=" method="GET">
+        <input type = "text" placeholder="search " name="search_q">
+        <input type="submit" value ="search">
+    </form>
+    <form action ="/server">
+        <input type ="checkbox" id ="age" name ="age">
+        <label for ="age">I am 18+</label>
+        <br>
+        <hr>
+        <div>
+            <input type="radio" name="fruit" id="apple">
+            <label for="apple">Apple</label>
+
+            <input type ="radio" name="fruit" id="Mango">
+            <label for="Mango">Mango</label>
+
+            <input type ="radio" name="fruit" id="Banana">
+            <label for="Banana">Banana</label>
+        </div>
+    <button >submit</button>
+    <div>
+        choose your subjects:
+        <input type="radio" id="maths" name="subjects">
+        <label for="maths">Maths</label>
+
+        <input type="radio" id="physics" name="subjects">
+        <label for="physics">Physics</label>
+
+        <input type="radio" id="Chemistry" name="subjects">
+        <label for="Chemistry">Chemistry</label>
+    </div>
+    <hr>
+    <div>
+        <select name ="profession" id="profession">
+            <option value ="">Select your profession</option>
+            <option value ="Developer">Developer</option>
+            <option value ="Machine Learning">Machine Learning</option>
+            <option value ="Data Science">Data Science</option>
+        </select>
+    </div>
+    <!--range-->
+    <form action="/serverl">
+        <label for="volume">Volume:</label>
+        <input type="range" id="volume" name="volume" min="0" max="100">
+        <br>
+        <labe for ="brightness">Brightness:</label>
+            <input type="range" id="Brightness" name="Brightness" min="0" max="100">       </labe>
+    </form>
+    <br>
+    <form action="/server">
+         <!--<label for="username">Username:</label>-->
+        <label for="feedback">please provide your valueable feedback:</label>
+        <text area id="feedback" col=5></text>
+    </form>
+</body>
+</html>
